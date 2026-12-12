@@ -106,3 +106,7 @@ roles.
 Automated functional tests for these modules live in `tests/` and are
 run with [webship-js](https://www.npmjs.com/package/webship-js); see
 `tests/README.md`.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.
